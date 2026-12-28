@@ -1,0 +1,6 @@
+Name        = Vengeful Interruption
+Version     = 1.0.0
+Essentials  = 21.1
+LBDS        = 1.0
+Link        = https://github.com/TheBigEye/test-sky
+Credits     = Arena Agent Mode (mod para La Base de Sky / Pokémon Essentials 21.1)

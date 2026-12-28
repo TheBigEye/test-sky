@@ -117,3 +117,24 @@ Pokemon = CHARIZARD,63
     Item = SITRUSBERRY
 Pokemon = BLASTOISE,63
     Item = SITRUSBERRY
+#-------------------------------
+[YOUNGSTER,VenduckDemo]
+LoseText = ¡Increíble! ¡Tu Venduck ha castigado todos mis ataques con prioridad!
+Pokemon = DRAGONITE,50
+    Moves = EXTREMESPEED,QUICKATTACK
+    AbilityIndex = 0
+Pokemon = LUCARIO,50
+    Moves = BULLETPUNCH,VACUUMWAVE,MACHPUNCH
+    AbilityIndex = 0
+Pokemon = AZUMARILL,50
+    Moves = AQUAJET,JETPUNCH
+    AbilityIndex = 0
+#-------------------------------
+[YOUNGSTER,VenduckDemoDoble]
+LoseText = ¡No valía la pena usar solo movimientos con prioridad contra Venduck!
+Pokemon = LUCARIO,50
+    Moves = BULLETPUNCH,VACUUMWAVE
+    AbilityIndex = 0
+Pokemon = AZUMARILL,50
+    Moves = AQUAJET,JETPUNCH
+    AbilityIndex = 0

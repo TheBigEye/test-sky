@@ -330,6 +330,12 @@ FrontSprite = 1,23
 ShadowX = 0
 ShadowSize = 3
 #-------------------------------
+[VENDUCK]
+BackSprite = 0,0
+FrontSprite = 1,23
+ShadowX = 0
+ShadowSize = 3
+#-------------------------------
 [MANKEY]
 BackSprite = 0,0
 FrontSprite = -3,27

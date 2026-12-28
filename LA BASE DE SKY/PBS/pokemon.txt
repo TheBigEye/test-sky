@@ -1453,6 +1453,7 @@ Habitat = WatersEdge
 Category = Pato
 Pokedex = Es un experto nadador. A veces, se entrena con nadadores profesionales. Cuando le brilla la frente, utiliza poderes psíquicos.
 Generation = 1
+Evolution = VENDUCK,Level,50
 #-------------------------------
 [MANKEY]
 Name = Mankey
@@ -26433,3 +26434,29 @@ Category = Controlador
 Pokedex = Su caparazón con forma de melocotón alberga un potente veneno con el que prepara un mochi tóxico que ofrece a humanos y Pokémon.
 Generation = 9
 Flags = Mythical
+#-------------------------------
+[VENDUCK]
+Name = Venduck
+Types = WATER,PSYCHIC
+BaseStats = 90,75,85,110,100,95
+GenderRatio = Female50Percent
+GrowthRate = Medium
+BaseExp = 200
+EVs = SPECIAL_ATTACK,2
+CatchRate = 45
+Happiness = 70
+Abilities = VENGEFULINTERRUPTION
+HiddenAbilities = SWIFTSWIM
+Moves = 1,SCRATCH,1,TAILWHIP,1,WATERGUN,1,PSYBEAM,1,CONFUSION,6,PSYBEAM,12,WATERPULSE,18,ZENHEADBUTT,24,DISABLE,30,SCALD,36,AMNESIA,42,HYDROPUMP,48,PSYCHIC,55,PSYSHOCK
+TutorMoves = AQUATAIL,BLIZZARD,CALMMIND,CONFUSERAY,ENDEAVOR,ENDURE,FACADE,FOCUSBLAST,FUTURESIGHT,GRASSKNOT,HAZE,HELPINGHAND,ICEBEAM,ICEPUNCH,ICYWIND,KNOCKOFF,LIGHTSCREEN,METRONOME,MUDDYWATER,MUDSHOT,NASTYPLOT,POWERGEM,PROTECT,PSYCHIC,PSYCHICNOISE,PSYCHUP,PSYSHOCK,RAINDANCE,REST,SCALD,SHADOWBALL,SIGNALBEAM,SLEEPTALK,SUBSTITUTE,SURF,SWIFT,TAUNT,THIEF,WATERFALL,WATERPULSE,WEATHERBALL,ZENHEADBUTT
+EggMoves = CLEARSMOG,CONFUSERAY,FUTURESIGHT,HYPNOSIS,PSYBEAM,SIMPLEBEAM,YAWN
+EggGroups = Water1,Field
+HatchSteps = 5120
+Height = 1.8
+Weight = 80.0
+Color = Blue
+Shape = BipedalTail
+Habitat = WatersEdge
+Category = Pato Psíquico
+Pokedex = PLACEHOLDER DE DEMO: un pato que despierta por completo sus poderes psíquicos cuando detecta un ataque prioritario. Sustituir este texto y sus sprites por los definitivos de Venduck.
+Generation = 9

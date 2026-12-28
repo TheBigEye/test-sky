@@ -1287,3 +1287,7 @@ Description = Reduce a la mitad el daño provocado por los movimientos de contac
 [PRIMEQUALITY]
 Name = Comanda Especial
 Description = Aumenta el Ataque Especial del usuario en un nivel al entrar en combate.
+#-------------------------------
+[VENGEFULINTERRUPTION]
+Name = Interrupción Vengativa
+Description = Si un rival usa un movimiento con prioridad contra él o un aliado, lo detecta y le inflige daño psíquico igual a 1/8 de sus PS máximos.
